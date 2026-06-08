@@ -1,0 +1,338 @@
+2026-06-08 03:07:30,214  INFO      main  WorkLock Pro starting up...
+2026-06-08 03:07:30,245  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 03:11:25,130  INFO      main  WorkLock Pro starting up...
+2026-06-08 03:11:25,138  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 03:11:25,230  INFO      security.security_manager  TimeMonitor started.
+2026-06-08 03:11:25,338  INFO      apscheduler.scheduler  Scheduler started
+2026-06-08 03:11:25,340  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 03:11:25,340  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 03:11:25,342  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:11:25,343  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:11:25,343  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:11:25,344  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:11:25,345  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:11:25,345  INFO      apscheduler.scheduler  Added job "ScheduleService._tick" to job store "default"
+2026-06-08 03:11:25,345  INFO      services.schedule_service  ScheduleService started.
+2026-06-08 03:11:26,539  INFO      main  GUI launched.
+2026-06-08 03:11:55,346  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:11:55 EEST)" (scheduled at 2026-06-08 03:11:55.345728+03:00)
+2026-06-08 03:11:55,355  INFO      services.schedule_service  LOCKED.
+2026-06-08 03:11:55,355  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:12:25 EEST)" executed successfully
+2026-06-08 03:12:00,704  INFO      apscheduler.scheduler  Scheduler has been shut down
+2026-06-08 03:12:00,766  ERROR     main  Cleanup error: Scheduler is not running
+2026-06-08 03:12:00,766  INFO      main  WorkLock Pro shut down cleanly.
+2026-06-08 03:20:23,796  INFO      main  WorkLock Pro starting up...
+2026-06-08 03:20:23,804  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 03:20:23,889  INFO      security.security_manager  TimeMonitor started.
+2026-06-08 03:20:23,957  INFO      apscheduler.scheduler  Scheduler started
+2026-06-08 03:20:23,959  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 03:20:23,959  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 03:20:23,960  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:20:23,961  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:20:23,962  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:20:23,963  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:20:23,964  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:20:23,964  INFO      apscheduler.scheduler  Added job "ScheduleService._tick" to job store "default"
+2026-06-08 03:20:23,964  INFO      services.schedule_service  ScheduleService started.
+2026-06-08 03:20:24,954  INFO      main  GUI launched.
+2026-06-08 03:20:31,970  INFO      matplotlib.font_manager  generated new fontManager
+2026-06-08 03:20:32,311  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:20:32,312  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:20:53,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:20:53 EEST)" (scheduled at 2026-06-08 03:20:53.964228+03:00)
+2026-06-08 03:20:53,974  INFO      services.schedule_service  UNLOCKED.
+2026-06-08 03:20:53,974  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:21:23 EEST)" executed successfully
+2026-06-08 03:20:59,148  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:20:59,149  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:21:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:21:53 EEST)" (scheduled at 2026-06-08 03:21:23.964228+03:00)
+2026-06-08 03:21:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:21:53 EEST)" executed successfully
+2026-06-08 03:21:50,524  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:21:50,525  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:21:52,233  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:21:52,234  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:21:53,688  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:21:53,688  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:21:53,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:22:23 EEST)" (scheduled at 2026-06-08 03:21:53.964228+03:00)
+2026-06-08 03:21:53,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:22:23 EEST)" executed successfully
+2026-06-08 03:21:54,496  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:21:54,496  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:21:55,181  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:21:55,182  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:22:15,793  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:22:15,794  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:22:23,041  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:22:23,042  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:22:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:22:53 EEST)" (scheduled at 2026-06-08 03:22:23.964228+03:00)
+2026-06-08 03:22:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:22:53 EEST)" executed successfully
+2026-06-08 03:22:53,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:23:23 EEST)" (scheduled at 2026-06-08 03:22:53.964228+03:00)
+2026-06-08 03:22:53,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:23:23 EEST)" executed successfully
+2026-06-08 03:23:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:23:53 EEST)" (scheduled at 2026-06-08 03:23:23.964228+03:00)
+2026-06-08 03:23:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:23:53 EEST)" executed successfully
+2026-06-08 03:23:53,966  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:24:23 EEST)" (scheduled at 2026-06-08 03:23:53.964228+03:00)
+2026-06-08 03:23:53,967  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:24:23 EEST)" executed successfully
+2026-06-08 03:24:08,119  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:24:08,120  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:24:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:24:53 EEST)" (scheduled at 2026-06-08 03:24:23.964228+03:00)
+2026-06-08 03:24:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:24:53 EEST)" executed successfully
+2026-06-08 03:24:53,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:25:23 EEST)" (scheduled at 2026-06-08 03:24:53.964228+03:00)
+2026-06-08 03:24:53,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:25:23 EEST)" executed successfully
+2026-06-08 03:25:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:25:53 EEST)" (scheduled at 2026-06-08 03:25:23.964228+03:00)
+2026-06-08 03:25:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:25:53 EEST)" executed successfully
+2026-06-08 03:25:53,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:26:23 EEST)" (scheduled at 2026-06-08 03:25:53.964228+03:00)
+2026-06-08 03:25:53,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:26:23 EEST)" executed successfully
+2026-06-08 03:26:23,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:26:53 EEST)" (scheduled at 2026-06-08 03:26:23.964228+03:00)
+2026-06-08 03:26:23,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:26:53 EEST)" executed successfully
+2026-06-08 03:26:53,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:27:23 EEST)" (scheduled at 2026-06-08 03:26:53.964228+03:00)
+2026-06-08 03:26:53,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:27:23 EEST)" executed successfully
+2026-06-08 03:27:23,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:27:53 EEST)" (scheduled at 2026-06-08 03:27:23.964228+03:00)
+2026-06-08 03:27:23,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:27:53 EEST)" executed successfully
+2026-06-08 03:27:24,575  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:27:24,576  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:27:48,160  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:27:48,162  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 03:27:53,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:28:23 EEST)" (scheduled at 2026-06-08 03:27:53.964228+03:00)
+2026-06-08 03:27:53,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:28:23 EEST)" executed successfully
+2026-06-08 03:28:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:28:53 EEST)" (scheduled at 2026-06-08 03:28:23.964228+03:00)
+2026-06-08 03:28:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:28:53 EEST)" executed successfully
+2026-06-08 03:28:53,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:29:23 EEST)" (scheduled at 2026-06-08 03:28:53.964228+03:00)
+2026-06-08 03:28:53,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:29:23 EEST)" executed successfully
+2026-06-08 03:29:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:29:53 EEST)" (scheduled at 2026-06-08 03:29:23.964228+03:00)
+2026-06-08 03:29:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:29:53 EEST)" executed successfully
+2026-06-08 03:29:53,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:30:23 EEST)" (scheduled at 2026-06-08 03:29:53.964228+03:00)
+2026-06-08 03:29:53,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:30:23 EEST)" executed successfully
+2026-06-08 03:30:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:30:53 EEST)" (scheduled at 2026-06-08 03:30:23.964228+03:00)
+2026-06-08 03:30:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:30:53 EEST)" executed successfully
+2026-06-08 03:30:53,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:31:23 EEST)" (scheduled at 2026-06-08 03:30:53.964228+03:00)
+2026-06-08 03:30:53,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:31:23 EEST)" executed successfully
+2026-06-08 03:31:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:31:53 EEST)" (scheduled at 2026-06-08 03:31:23.964228+03:00)
+2026-06-08 03:31:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:31:53 EEST)" executed successfully
+2026-06-08 03:31:53,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:32:23 EEST)" (scheduled at 2026-06-08 03:31:53.964228+03:00)
+2026-06-08 03:31:53,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:32:23 EEST)" executed successfully
+2026-06-08 03:32:23,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:32:53 EEST)" (scheduled at 2026-06-08 03:32:23.964228+03:00)
+2026-06-08 03:32:23,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:32:53 EEST)" executed successfully
+2026-06-08 03:32:53,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:33:23 EEST)" (scheduled at 2026-06-08 03:32:53.964228+03:00)
+2026-06-08 03:32:53,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:33:23 EEST)" executed successfully
+2026-06-08 03:33:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:33:53 EEST)" (scheduled at 2026-06-08 03:33:23.964228+03:00)
+2026-06-08 03:33:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:33:53 EEST)" executed successfully
+2026-06-08 03:33:53,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:34:23 EEST)" (scheduled at 2026-06-08 03:33:53.964228+03:00)
+2026-06-08 03:33:53,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:34:23 EEST)" executed successfully
+2026-06-08 03:34:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:34:53 EEST)" (scheduled at 2026-06-08 03:34:23.964228+03:00)
+2026-06-08 03:34:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:34:53 EEST)" executed successfully
+2026-06-08 03:34:53,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:35:23 EEST)" (scheduled at 2026-06-08 03:34:53.964228+03:00)
+2026-06-08 03:34:53,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:35:23 EEST)" executed successfully
+2026-06-08 03:35:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:35:53 EEST)" (scheduled at 2026-06-08 03:35:23.964228+03:00)
+2026-06-08 03:35:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:35:53 EEST)" executed successfully
+2026-06-08 03:35:53,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:36:23 EEST)" (scheduled at 2026-06-08 03:35:53.964228+03:00)
+2026-06-08 03:35:53,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:36:23 EEST)" executed successfully
+2026-06-08 03:36:23,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:36:53 EEST)" (scheduled at 2026-06-08 03:36:23.964228+03:00)
+2026-06-08 03:36:23,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:36:53 EEST)" executed successfully
+2026-06-08 03:36:53,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:37:23 EEST)" (scheduled at 2026-06-08 03:36:53.964228+03:00)
+2026-06-08 03:36:53,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:37:23 EEST)" executed successfully
+2026-06-08 03:37:23,965  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:37:53 EEST)" (scheduled at 2026-06-08 03:37:23.964228+03:00)
+2026-06-08 03:37:23,966  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:37:53 EEST)" executed successfully
+2026-06-08 03:37:49,984  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 03:37:49,984  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 03:37:49,986  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:37:49,987  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:37:49,988  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:37:49,989  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:37:49,990  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:37:53,964  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:38:23 EEST)" (scheduled at 2026-06-08 03:37:53.964228+03:00)
+2026-06-08 03:37:53,965  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:38:23 EEST)" executed successfully
+2026-06-08 03:37:56,657  INFO      apscheduler.scheduler  Scheduler has been shut down
+2026-06-08 03:37:56,764  ERROR     main  Cleanup error: Scheduler is not running
+2026-06-08 03:37:56,765  INFO      main  WorkLock Pro shut down cleanly.
+2026-06-08 03:38:07,118  INFO      main  WorkLock Pro starting up...
+2026-06-08 03:38:07,126  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 03:38:07,209  INFO      security.security_manager  TimeMonitor started.
+2026-06-08 03:38:07,275  INFO      apscheduler.scheduler  Scheduler started
+2026-06-08 03:38:07,277  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 03:38:07,277  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 03:38:07,279  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:38:07,280  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:38:07,281  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:38:07,281  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:38:07,282  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:38:07,282  INFO      apscheduler.scheduler  Added job "ScheduleService._tick" to job store "default"
+2026-06-08 03:38:07,283  INFO      services.schedule_service  ScheduleService started.
+2026-06-08 03:38:08,263  INFO      main  GUI launched.
+2026-06-08 03:38:37,282  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:38:37 EEST)" (scheduled at 2026-06-08 03:38:37.282470+03:00)
+2026-06-08 03:38:37,291  INFO      services.schedule_service  LOCKED.
+2026-06-08 03:38:37,291  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:39:07 EEST)" executed successfully
+2026-06-08 03:46:34,914  INFO      main  WorkLock Pro starting up...
+2026-06-08 03:46:34,921  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 03:46:35,004  INFO      security.security_manager  TimeMonitor started.
+2026-06-08 03:46:35,073  INFO      apscheduler.scheduler  Scheduler started
+2026-06-08 03:46:35,075  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 03:46:35,075  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 03:46:35,077  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:46:35,078  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:46:35,078  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:46:35,079  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:46:35,080  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:46:35,080  INFO      apscheduler.scheduler  Added job "ScheduleService._tick" to job store "default"
+2026-06-08 03:46:35,080  INFO      services.schedule_service  ScheduleService started.
+2026-06-08 03:46:36,085  INFO      main  GUI launched.
+2026-06-08 03:47:05,081  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:47:05 EEST)" (scheduled at 2026-06-08 03:47:05.080668+03:00)
+2026-06-08 03:47:05,344  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 03:47:35 EEST)" executed successfully
+2026-06-08 03:50:53,212  INFO      main  WorkLock Pro starting up...
+2026-06-08 03:50:53,213  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 03:50:53,220  INFO      security.security_manager  TimeMonitor started.
+2026-06-08 03:50:53,221  INFO      apscheduler.scheduler  Scheduler started
+2026-06-08 03:50:53,222  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 03:50:53,222  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 03:50:53,224  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:50:53,225  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:50:53,225  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:50:53,226  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:50:53,227  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:50:53,227  INFO      apscheduler.scheduler  Added job "ScheduleService._tick" to job store "default"
+2026-06-08 03:50:53,227  INFO      services.schedule_service  ScheduleService started.
+2026-06-08 03:55:02,910  INFO      main  WorkLock Pro starting up...
+2026-06-08 03:55:02,912  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 03:55:02,919  INFO      security.security_manager  TimeMonitor started.
+2026-06-08 03:55:02,920  INFO      apscheduler.scheduler  Scheduler started
+2026-06-08 03:55:02,921  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 03:55:02,921  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 03:55:02,923  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:55:02,923  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:55:02,924  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:55:02,925  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:55:02,926  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:55:02,926  INFO      apscheduler.scheduler  Added job "ScheduleService._tick" to job store "default"
+2026-06-08 03:55:02,926  INFO      services.schedule_service  ScheduleService started.
+2026-06-08 03:57:44,616  INFO      main  WorkLock Pro starting up...
+2026-06-08 03:57:44,617  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 03:57:44,625  INFO      security.security_manager  TimeMonitor started.
+2026-06-08 03:57:44,626  INFO      apscheduler.scheduler  Scheduler started
+2026-06-08 03:57:44,627  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 03:57:44,628  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 03:57:44,629  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:57:44,630  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:57:44,631  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:57:44,632  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:57:44,632  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 03:57:44,633  INFO      apscheduler.scheduler  Added job "ScheduleService._tick" to job store "default"
+2026-06-08 03:57:44,633  INFO      services.schedule_service  ScheduleService started.
+2026-06-08 04:06:26,662  INFO      main  WorkLock Pro starting up...
+2026-06-08 04:06:26,663  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 04:06:26,671  INFO      security.security_manager  TimeMonitor started.
+2026-06-08 04:06:26,672  INFO      apscheduler.scheduler  Scheduler started
+2026-06-08 04:06:26,673  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 04:06:26,673  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 04:06:26,675  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:06:26,676  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:06:26,676  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:06:26,677  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:06:26,678  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:06:26,678  INFO      apscheduler.scheduler  Added job "ScheduleService._tick" to job store "default"
+2026-06-08 04:06:26,678  INFO      services.schedule_service  ScheduleService started.
+2026-06-08 04:07:24,021  INFO      main  WorkLock Pro starting up...
+2026-06-08 04:07:24,022  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 04:07:24,030  INFO      security.security_manager  TimeMonitor started.
+2026-06-08 04:07:24,031  INFO      apscheduler.scheduler  Scheduler started
+2026-06-08 04:07:24,032  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 04:07:24,032  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 04:07:24,034  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:07:24,035  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:07:24,035  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:07:24,036  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:07:24,037  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:07:24,037  INFO      apscheduler.scheduler  Added job "ScheduleService._tick" to job store "default"
+2026-06-08 04:07:24,037  INFO      services.schedule_service  ScheduleService started.
+2026-06-08 04:07:25,068  INFO      ui.main_window  Lock screen shown.
+2026-06-08 04:07:25,180  INFO      main  GUI launched.
+2026-06-08 04:07:54,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:07:54 EEST)" (scheduled at 2026-06-08 04:07:54.037775+03:00)
+2026-06-08 04:07:54,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:08:24 EEST)" executed successfully
+2026-06-08 04:08:24,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:08:54 EEST)" (scheduled at 2026-06-08 04:08:24.037775+03:00)
+2026-06-08 04:08:24,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:08:54 EEST)" executed successfully
+2026-06-08 04:08:54,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:09:24 EEST)" (scheduled at 2026-06-08 04:08:54.037775+03:00)
+2026-06-08 04:08:54,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:09:24 EEST)" executed successfully
+2026-06-08 04:09:24,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:09:54 EEST)" (scheduled at 2026-06-08 04:09:24.037775+03:00)
+2026-06-08 04:09:24,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:09:54 EEST)" executed successfully
+2026-06-08 04:09:39,280  INFO      ui.main_window  Lock screen hidden.
+2026-06-08 04:09:39,283  INFO      services.schedule_service  Emergency override active for 30 minutes.
+2026-06-08 04:09:44,048  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 04:09:44,049  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 04:09:53,839  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 04:09:53,840  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 04:09:54,037  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:10:24 EEST)" (scheduled at 2026-06-08 04:09:54.037775+03:00)
+2026-06-08 04:09:54,046  INFO      services.schedule_service  UNLOCKED.
+2026-06-08 04:09:54,047  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:10:24 EEST)" executed successfully
+2026-06-08 04:09:57,354  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 04:09:57,355  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 04:10:24,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:10:54 EEST)" (scheduled at 2026-06-08 04:10:24.037775+03:00)
+2026-06-08 04:10:24,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:10:54 EEST)" executed successfully
+2026-06-08 04:10:46,407  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 04:10:46,407  INFO      matplotlib.category  Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 04:10:54,039  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:11:24 EEST)" (scheduled at 2026-06-08 04:10:54.037775+03:00)
+2026-06-08 04:10:54,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:11:24 EEST)" executed successfully
+2026-06-08 04:11:24,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:11:54 EEST)" (scheduled at 2026-06-08 04:11:24.037775+03:00)
+2026-06-08 04:11:24,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:11:54 EEST)" executed successfully
+2026-06-08 04:11:54,039  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:12:24 EEST)" (scheduled at 2026-06-08 04:11:54.037775+03:00)
+2026-06-08 04:11:54,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:12:24 EEST)" executed successfully
+2026-06-08 04:12:24,039  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:12:54 EEST)" (scheduled at 2026-06-08 04:12:24.037775+03:00)
+2026-06-08 04:12:24,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:12:54 EEST)" executed successfully
+2026-06-08 04:12:54,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:13:24 EEST)" (scheduled at 2026-06-08 04:12:54.037775+03:00)
+2026-06-08 04:12:54,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:13:24 EEST)" executed successfully
+2026-06-08 04:13:24,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:13:54 EEST)" (scheduled at 2026-06-08 04:13:24.037775+03:00)
+2026-06-08 04:13:24,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:13:54 EEST)" executed successfully
+2026-06-08 04:13:54,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:14:24 EEST)" (scheduled at 2026-06-08 04:13:54.037775+03:00)
+2026-06-08 04:13:54,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:14:24 EEST)" executed successfully
+2026-06-08 04:14:24,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:14:54 EEST)" (scheduled at 2026-06-08 04:14:24.037775+03:00)
+2026-06-08 04:14:24,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:14:54 EEST)" executed successfully
+2026-06-08 04:14:54,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:15:24 EEST)" (scheduled at 2026-06-08 04:14:54.037775+03:00)
+2026-06-08 04:14:54,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:15:24 EEST)" executed successfully
+2026-06-08 04:15:24,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:15:54 EEST)" (scheduled at 2026-06-08 04:15:24.037775+03:00)
+2026-06-08 04:15:24,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:15:54 EEST)" executed successfully
+2026-06-08 04:15:54,037  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:16:24 EEST)" (scheduled at 2026-06-08 04:15:54.037775+03:00)
+2026-06-08 04:15:54,038  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:16:24 EEST)" executed successfully
+2026-06-08 04:16:24,037  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:16:54 EEST)" (scheduled at 2026-06-08 04:16:24.037775+03:00)
+2026-06-08 04:16:24,038  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:16:54 EEST)" executed successfully
+2026-06-08 04:16:54,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:17:24 EEST)" (scheduled at 2026-06-08 04:16:54.037775+03:00)
+2026-06-08 04:16:54,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:17:24 EEST)" executed successfully
+2026-06-08 04:17:24,039  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:17:54 EEST)" (scheduled at 2026-06-08 04:17:24.037775+03:00)
+2026-06-08 04:17:24,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:17:54 EEST)" executed successfully
+2026-06-08 04:17:54,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:18:24 EEST)" (scheduled at 2026-06-08 04:17:54.037775+03:00)
+2026-06-08 04:17:54,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:18:24 EEST)" executed successfully
+2026-06-08 04:18:24,039  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:18:54 EEST)" (scheduled at 2026-06-08 04:18:24.037775+03:00)
+2026-06-08 04:18:24,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:18:54 EEST)" executed successfully
+2026-06-08 04:18:54,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:19:24 EEST)" (scheduled at 2026-06-08 04:18:54.037775+03:00)
+2026-06-08 04:18:54,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:19:24 EEST)" executed successfully
+2026-06-08 04:19:24,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:19:54 EEST)" (scheduled at 2026-06-08 04:19:24.037775+03:00)
+2026-06-08 04:19:24,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:19:54 EEST)" executed successfully
+2026-06-08 04:19:54,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:20:24 EEST)" (scheduled at 2026-06-08 04:19:54.037775+03:00)
+2026-06-08 04:19:54,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:20:24 EEST)" executed successfully
+2026-06-08 04:20:24,039  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:20:54 EEST)" (scheduled at 2026-06-08 04:20:24.037775+03:00)
+2026-06-08 04:20:24,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:20:54 EEST)" executed successfully
+2026-06-08 04:20:54,039  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:21:24 EEST)" (scheduled at 2026-06-08 04:20:54.037775+03:00)
+2026-06-08 04:20:54,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:21:24 EEST)" executed successfully
+2026-06-08 04:21:24,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:21:54 EEST)" (scheduled at 2026-06-08 04:21:24.037775+03:00)
+2026-06-08 04:21:24,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:21:54 EEST)" executed successfully
+2026-06-08 04:21:54,039  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:22:24 EEST)" (scheduled at 2026-06-08 04:21:54.037775+03:00)
+2026-06-08 04:21:54,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:22:24 EEST)" executed successfully
+2026-06-08 04:22:24,039  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:22:54 EEST)" (scheduled at 2026-06-08 04:22:24.037775+03:00)
+2026-06-08 04:22:24,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:22:54 EEST)" executed successfully
+2026-06-08 04:22:54,039  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:23:24 EEST)" (scheduled at 2026-06-08 04:22:54.037775+03:00)
+2026-06-08 04:22:54,040  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:23:24 EEST)" executed successfully
+2026-06-08 04:23:24,038  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:23:54 EEST)" (scheduled at 2026-06-08 04:23:24.037775+03:00)
+2026-06-08 04:23:24,039  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:23:54 EEST)" executed successfully
+2026-06-08 04:23:26,981  INFO      apscheduler.scheduler  Scheduler has been shut down
+2026-06-08 04:23:27,050  ERROR     main  Cleanup error: Scheduler is not running
+2026-06-08 04:23:27,050  INFO      main  WorkLock Pro shut down cleanly.
+2026-06-08 04:24:03,798  INFO      main  WorkLock Pro starting up...
+2026-06-08 04:24:03,799  INFO      database.db_manager  Database initialized successfully.
+2026-06-08 04:24:03,808  INFO      security.security_manager  TimeMonitor started.
+2026-06-08 04:24:03,809  INFO      apscheduler.scheduler  Scheduler started
+2026-06-08 04:24:03,810  INFO      apscheduler.scheduler  Added job "ScheduleService._do_unlock" to job store "default"
+2026-06-08 04:24:03,811  INFO      apscheduler.scheduler  Added job "ScheduleService._do_lock" to job store "default"
+2026-06-08 04:24:03,812  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:24:03,813  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:24:03,814  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:24:03,815  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:24:03,815  INFO      apscheduler.scheduler  Added job "notify_lock_warning" to job store "default"
+2026-06-08 04:24:03,816  INFO      apscheduler.scheduler  Added job "ScheduleService._tick" to job store "default"
+2026-06-08 04:24:03,816  INFO      services.schedule_service  ScheduleService started.
+2026-06-08 04:24:04,977  INFO      ui.main_window  Lock screen shown.
+2026-06-08 04:24:05,146  INFO      main  GUI launched.
+2026-06-08 04:24:33,816  INFO      apscheduler.executors.default  Running job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:24:33 EEST)" (scheduled at 2026-06-08 04:24:33.816123+03:00)
+2026-06-08 04:24:33,825  INFO      services.schedule_service  LOCKED.
+2026-06-08 04:24:33,826  INFO      apscheduler.executors.default  Job "ScheduleService._tick (trigger: interval[0:00:30], next run at: 2026-06-08 04:25:03 EEST)" executed successfully
